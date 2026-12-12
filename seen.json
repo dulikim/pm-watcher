@@ -132,7 +132,9 @@
   "3ced3a3b-c1dc-406e-9949-2fbc2be31d0c",
   "3d042c0b-2191-41d6-96a2-f9e09403a3dc",
   "3d10c362-0c0a-4092-936e-46903e7fea25",
+  "3dc7e2e7-7d88-408e-b4e4-5101badc4f38",
   "3e2fa4d6-9588-4f77-a073-1747d963be9e",
+  "3e3e0ced-0aa4-4a94-80a9-5475332cbc44",
   "3f7f1ec7-9f65-4d5d-aae0-2c85aaf321aa",
   "411eb513-344a-4841-864d-154112a6f7ac",
   "41b71a2f-21db-4f85-8607-bc6c660dba23",
@@ -223,6 +225,7 @@
   "6654bd72-f018-4dc9-b60f-bd2691289b7a",
   "67c38e84-2904-4f41-b7d9-11a2d287366b",
   "68916cbe-97cc-414d-8732-d68540a99d35",
+  "692910d8-f099-413e-9326-7fdd62447fb8",
   "69d073f7-29c2-47a9-9d99-d87676c3ea7b",
   "6a36b7f9-3aea-44d6-b6a2-b8ba794476ea",
   "6a849ae3-5b64-44ef-8bcc-a7bb32766d9f",
@@ -1467,6 +1470,7 @@
   "https://jobright.ai/jobs/info/6b073a7afbcb892eea5e19fb",
   "https://jobright.ai/jobs/info/6b07457c20135524ca72b5b3",
   "https://jobright.ai/jobs/info/6b076329fbcb892eea5e2aeb",
+  "https://jobright.ai/jobs/info/6b076ff4b624dcc57de7a49a",
   "https://jobright.ai/jobs/info/6b07704c6c5083822fdc9aeb",
   "https://jobright.ai/jobs/info/6b0774b220135524ca72ccff",
   "https://jobright.ai/jobs/info/6b078d06bdbb485d4ec687a2",
@@ -1520,6 +1524,7 @@
   "https://jobright.ai/jobs/info/6b1a026d4be7f62abc4986b1",
   "https://jobright.ai/jobs/info/6b1a0e8d75b6738bbb62d24a",
   "https://jobright.ai/jobs/info/6b1a112b35e133e07b9c0a10",
+  "https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d",
   "https://jobright.ai/jobs/info/6b1a1ca3857c8513ea4d3751",
   "https://jobright.ai/jobs/info/6b1a1f0ecb7d2a9b3f64d9fc",
   "https://jobright.ai/jobs/info/6b1a29edacbb325ef7208102",
@@ -1530,7 +1535,12 @@
   "https://jobright.ai/jobs/info/6b1b01cc62673928271bb6f9",
   "https://jobright.ai/jobs/info/6b1b05d48bc4b81ca059e652",
   "https://jobright.ai/jobs/info/6b1b1e15e958dcd034887836",
-  "https://jobright.ai/jobs/info/6b1b35a3c4310730532554e3"
+  "https://jobright.ai/jobs/info/6b1b35a3c4310730532554e3",
+  "https://jobright.ai/jobs/info/6b1c7c268765b02ed79b7886",
+  "https://jobright.ai/jobs/info/6b1c926e90b92e4d0cd57ff1",
+  "https://jobright.ai/jobs/info/6b1c976c2e69ff207dfbc43e",
+  "https://jobright.ai/jobs/info/6b1ca819f37a0e9d31bf8542",
+  "https://jobright.ai/jobs/info/6b1ca828be37db81c2bc8f47"
  ],
- "updated": "2026-12-11T10:25:19.037498+00:00"
+ "updated": "2026-12-12T03:36:06.551678+00:00"
 }
